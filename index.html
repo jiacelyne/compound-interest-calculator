@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Compound interest calculator</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <h1>Compound Interest Calculator</h1>
+    <div class="formula-container">
+      <div><h3>A =</h3></div>
+      <div><h3>P(1+r/n)</h3></div>
+      <div class="tn"><b>tn</b></div>
+    </div>
+    <div class="container">
+      <div class="img_one">
+        <img
+          src="https://www.shutterstock.com/image-vector/cute-monkey-vector-icon-funny-260nw-2583192485.jpg"
+          alt="monkey"
+          width="60px"
+          height="70px"
+        />
+      </div>
+      <div class="p">P: <input type="number" id="P-input" /></div>
+      <div class="p_desc">Principal Sum</div>
+      <div class="r">r: <input type="number" id="r-input" /></div>
+      <div class="r_desc">Nominal Annual Interest Rate</div>
+      <div class="n">
+        <label for="n-input">n: </label>
+        <select id="n-input">
+          <option value="0">--Please choose a frequency--</option>
+          <option value="1">Annual (1)</option>
+          <option value="12">Monthly (12)</option>
+          <option value="52">Weekly (52)</option>
+          <option value="365">Daily (365)</option>
+        </select>
+      </div>
+      <div class="n_desc">Compounding Frequency</div>
+      <div class="t-slider">
+        <input
+          type="range"
+          min="1"
+          max="100"
+          value="50"
+          class="slider"
+          id="myRange"
+        />
+        <p>t: <span id="demo"></span></p>
+      </div>
+      <div class="t_desc">Overall Length of Time in Years</div>
+      <div class="a">
+        <button type="button" onclick="calculateTotal()">Calculate</button>
+      </div>
+      <div class="a_desc">
+        <p>A: <span id="result"></span></p>
+      </div>
+      <div class="img_two">
+        <img
+          src="https://www.shutterstock.com/image-vector/cute-monkey-holding-calculator-icon-260nw-2053716077.jpg"
+          alt="monkey2"
+          width="100px"
+          height="100px"
+        />
+      </div>
+    </div>
+    <footer>
+      <p>
+        <a
+          href="https://codesandbox.io/p/sandbox/compound-interest-calculator-fpn3m4?file=%2Findex.html%3A45%2C63"
+          >Code Sanbox Repo</a
+        >
+      </p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
